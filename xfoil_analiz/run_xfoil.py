@@ -40,7 +40,12 @@ PACC
 
 QUIT
 """
-    subprocess.run(["xfoil"], input=cmds, text=True, capture_output=True, timeout=600, env=ENV)
+    try:
+        subprocess.run(["xfoil"], input=cmds, text=True, capture_output=True, timeout=180, env=ENV)
+    except subprocess.TimeoutExpired:
+        # FPE tuzagi kapaliyken XFOIL nadiren NaN dongusune girer; o ana kadar
+        # PACC ile yazilmis yakinsamis noktalar korunur.
+        print(f"  uyari: {name} Re={re_} zaman asimi, kismi polar kullaniliyor")
     # .pol -> sirali .csv
     rows = []
     for line in open(raw):
@@ -55,6 +60,8 @@ QUIT
     return raw, len(rows)
 
 if __name__ == "__main__":
-    for n in PROFILES:
+    import sys
+    todo = sys.argv[1:] or PROFILES
+    for n in todo:
         for r in RES:
             print(*run(n, r), "/ 81 nokta yakinsadi")

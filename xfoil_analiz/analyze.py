@@ -22,7 +22,9 @@ for n in NAMES:
         end = np.where(pos, np.clip(p["CL"], 0, None) ** 1.5 / p["CD"], 0)
         i_clmax, i_ld, i_end = p["CL"].argmax(), ld.argmax(), end.argmax()
         missing = sorted(set(ALL) - set(p["alpha"].tolist()))
-        rows.append(dict(profil=NAMES[n], Re=f"{re}k",
+        # CL hala artarken polar bittiyse perdovites yakalanmamistir: CLmax yalnizca alt sinir.
+        stall = "evet" if i_clmax < len(p["CL"]) - 1 else "hayir (alt sinir)"
+        rows.append(dict(profil=NAMES[n], Re=f"{re}k", stall_yakalandi=stall,
             CLmax=round(p["CL"][i_clmax], 3), a_CLmax=p["alpha"][i_clmax],
             LD_max=round(ld[i_ld], 1), a_LDmax=p["alpha"][i_ld], CL_at_LDmax=round(p["CL"][i_ld], 3),
             END_max=round(end[i_end], 1), a_ENDmax=p["alpha"][i_end],
