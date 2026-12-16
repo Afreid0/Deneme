@@ -1,0 +1,122 @@
+{
+ "Nx (Ny=0) | kisitsiz": {
+  "global_optimum": "[±45/±45/±45/±45/±45/±45/±45/±45/±45/±45/±45/±45]s",
+  "lambda_opt": 6.0472,
+  "ga_best": "[±45/±45/±45/±45/±45/±45/±45/±45/±45/±45/±45/±45]s",
+  "ga_lambda": 6.0472,
+  "ga_basari": "10/10",
+  "ga_ort_degerlendirme": 708,
+  "taranan_oran_yuzde": 0.133,
+  "tabanlar": {
+   "kuazi-izotropik [0₂/±45/90₂]": 4.3816,
+   "[±45]": 6.0472,
+   "[0₂/90₂]": 3.566,
+   "[0₂]": 1.9088
+  },
+  "kazanc_kuazi_izo_yuzde": 38.0,
+  "ga_ort_optimuma_oran": 1.0,
+  "ga_en_kotu_oran": 1.0,
+  "D16_D11_orani": 0.0473,
+  "D26_D22_orani": 0.0473
+ },
+ "Ny = 0,25 Nx | kisitsiz": {
+  "global_optimum": "[±45/±45/±45/90₂/±45/±45/90₂/±45/90₂/±45/90₂/90₂]s",
+  "lambda_opt": 4.4323,
+  "ga_best": "[±45/±45/±45/90₂/±45/±45/90₂/±45/90₂/±45/90₂/90₂]s",
+  "ga_lambda": 4.4323,
+  "ga_basari": "4/10",
+  "ga_ort_degerlendirme": 1264,
+  "taranan_oran_yuzde": 0.238,
+  "tabanlar": {
+   "kuazi-izotropik [0₂/±45/90₂]": 3.2406,
+   "[±45]": 4.0265,
+   "[0₂/90₂]": 2.8528,
+   "[0₂]": 0.9544
+  },
+  "kazanc_kuazi_izo_yuzde": 36.8,
+  "ga_ort_optimuma_oran": 0.9998,
+  "ga_en_kotu_oran": 0.999,
+  "D16_D11_orani": 0.0414,
+  "D26_D22_orani": 0.0238
+ },
+ "Ny = 0,5 Nx | kisitsiz": {
+  "global_optimum": "[±45/90₂/±45/90₂/±45/90₂/±45/90₂/90₂/±45/90₂/90₂]s",
+  "lambda_opt": 3.283,
+  "ga_best": "[±45/90₂/±45/90₂/±45/90₂/±45/90₂/90₂/±45/90₂/90₂]s",
+  "ga_lambda": 3.283,
+  "ga_basari": "9/10",
+  "ga_ort_degerlendirme": 1390,
+  "taranan_oran_yuzde": 0.262,
+  "tabanlar": {
+   "kuazi-izotropik [0₂/±45/90₂]": 2.1604,
+   "[±45]": 2.6844,
+   "[0₂/90₂]": 2.1117,
+   "[0₂]": 0.6363
+  },
+  "kazanc_kuazi_izo_yuzde": 52.0,
+  "ga_ort_optimuma_oran": 1.0,
+  "ga_en_kotu_oran": 0.9997,
+  "D16_D11_orani": 0.038,
+  "D26_D22_orani": 0.012
+ },
+ "Nx (Ny=0) | %10 kurali": {
+  "global_optimum": "[±45/±45/±45/±45/±45/±45/±45/±45/0₂/0₂/90₂/90₂]s",
+  "lambda_opt": 5.9553,
+  "ga_best": "[±45/±45/±45/±45/±45/±45/±45/±45/90₂/0₂/0₂/90₂]s",
+  "ga_lambda": 5.9553,
+  "ga_basari": "10/10",
+  "ga_ort_degerlendirme": 1667,
+  "taranan_oran_yuzde": 0.314,
+  "tabanlar": {
+   "kuazi-izotropik [0₂/±45/90₂]": 4.3816,
+   "[±45]": 6.0472,
+   "[0₂/90₂]": 3.566,
+   "[0₂]": 1.9088
+  },
+  "kazanc_kuazi_izo_yuzde": 35.9,
+  "ga_ort_optimuma_oran": 1.0,
+  "ga_en_kotu_oran": 1.0,
+  "D16_D11_orani": 0.0394,
+  "D26_D22_orani": 0.0427
+ },
+ "Ny = 0,25 Nx | %10 kurali": {
+  "global_optimum": "[±45/±45/±45/±45/90₂/90₂/±45/90₂/±45/±45/0₂/0₂]s",
+  "lambda_opt": 4.4185,
+  "ga_best": "[±45/±45/±45/±45/90₂/90₂/±45/90₂/±45/±45/0₂/0₂]s",
+  "ga_lambda": 4.4185,
+  "ga_basari": "6/10",
+  "ga_ort_degerlendirme": 1728,
+  "taranan_oran_yuzde": 0.325,
+  "tabanlar": {
+   "kuazi-izotropik [0₂/±45/90₂]": 3.2406,
+   "[±45]": 4.0265,
+   "[0₂/90₂]": 2.8528,
+   "[0₂]": 0.9544
+  },
+  "kazanc_kuazi_izo_yuzde": 36.3,
+  "ga_ort_optimuma_oran": 0.9997,
+  "ga_en_kotu_oran": 0.9987,
+  "D16_D11_orani": 0.0402,
+  "D26_D22_orani": 0.0233
+ },
+ "Ny = 0,5 Nx | %10 kurali": {
+  "global_optimum": "[90₂/±45/±45/90₂/90₂/±45/±45/±45/±45/±45/0₂/0₂]s",
+  "lambda_opt": 3.2743,
+  "ga_best": "[90₂/±45/±45/90₂/90₂/±45/±45/±45/±45/±45/0₂/0₂]s",
+  "ga_lambda": 3.2743,
+  "ga_basari": "4/10",
+  "ga_ort_degerlendirme": 1928,
+  "taranan_oran_yuzde": 0.363,
+  "tabanlar": {
+   "kuazi-izotropik [0₂/±45/90₂]": 2.1604,
+   "[±45]": 2.6844,
+   "[0₂/90₂]": 2.1117,
+   "[0₂]": 0.6363
+  },
+  "kazanc_kuazi_izo_yuzde": 51.6,
+  "ga_ort_optimuma_oran": 0.9996,
+  "ga_en_kotu_oran": 0.999,
+  "D16_D11_orani": 0.0436,
+  "D26_D22_orani": 0.014
+ }
+}
