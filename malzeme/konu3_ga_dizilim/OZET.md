@@ -15,9 +15,9 @@ Kompozit kanat kaplamalarında aynı malzeme ve aynı kalınlıkla, yalnızca ka
 
 | Yük durumu | En iyi dizilim (dıştan içe, simetrik) | λ (en iyi) | λ (kuazi-izotropik) | Artış | GA kesin çözümü bulma | Taranan oran |
 |---|---|---|---|---|---|---|
-| Nx | [±45₈/0₄/90₄]s | 5,955 | 4,382 | %35,9 | 10/10 | %0,31 |
-| Ny = 0,25 Nx | [±45₄/90₄/±45/90₂/±45₂/0₄]s | 4,419 | 3,241 | %36,3 | 6/10 | %0,33 |
-| Ny = 0,5 Nx | [90₂/±45₂/90₄/±45₅/0₄]s | 3,274 | 2,160 | %51,6 | 4/10 | %0,36 |
+| Nx | [(±45)₈/0₄/90₄]s | 5,955 | 4,382 | %35,9 | 10/10 | %0,31 |
+| Ny = 0,25 Nx | [(±45)₄/90₄/±45/90₂/(±45)₂/0₄]s | 4,419 | 3,241 | %36,3 | 6/10 | %0,33 |
+| Ny = 0,5 Nx | [90₂/(±45)₂/90₄/(±45)₅/0₄]s | 3,274 | 2,160 | %51,6 | 4/10 | %0,36 |
 
 Not: GA'nın kesin çözümü bulamadığı çalıştırmalarda da sonuç en iyi çözümün en fazla %0,13 altındadır. Kısıtsız durumda tek yönlü basmanın en iyisi tamamen ±45 dizilimdir; bu pratikte kullanılmaz, bu yüzden %10 kuralı eklendi.
 
