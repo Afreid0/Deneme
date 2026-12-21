@@ -1,0 +1,554 @@
+1
+00:00:03,200 --> 00:00:05,239
+Sabaha karşı, dört kırk iki.
+
+2
+00:00:05,989 --> 00:00:10,916
+Bir test standı. Üstünde, aylarca uğraşılmış
+bir hibrit roket motoru.
+
+3
+00:00:11,466 --> 00:00:15,226
+Ekip hazır. Kameralar kayıtta. Geri sayım
+başlıyor.
+
+4
+00:00:15,876 --> 00:00:16,639
+Üç.
+
+5
+00:00:16,839 --> 00:00:17,634
+İki.
+
+6
+00:00:17,834 --> 00:00:18,549
+Bir.
+
+7
+00:00:23,899 --> 00:00:25,578
+Üç buçuk saniye sürdü.
+
+8
+00:00:26,028 --> 00:00:29,920
+Yanma odasında basınç yükselmişti. Sensör
+bunu gördü.
+
+9
+00:00:30,170 --> 00:00:32,229
+Ama sensöre bakan kimse yoktu.
+
+10
+00:00:32,979 --> 00:00:35,518
+Bu film, o bakan gözü yapmakla ilgili.
+
+11
+00:00:45,568 --> 00:00:50,452
+LabVIEW, 1986'da, ölçüm yapan insanlar için
+doğdu.
+
+12
+00:00:50,552 --> 00:00:56,205
+Çıkış fikri basitti: mühendis zaten şema
+çiziyor. Öyleyse program da şema olsun.
+
+13
+00:00:56,455 --> 00:01:01,570
+Burada satır satır kod yazmazsınız. Kutuları
+kablolarla bağlarsınız.
+
+14
+00:01:01,820 --> 00:01:05,675
+Yaptığınız her programa VI denir. Yani sanal
+enstrüman.
+
+15
+00:01:05,825 --> 00:01:07,883
+Ve her VI'ın iki yüzü vardır.
+
+16
+00:01:08,133 --> 00:01:14,038
+Ön yüz, Front Panel. Düğmeler, göstergeler,
+grafikler. Kullanıcının gördüğü yer.
+
+17
+00:01:14,288 --> 00:01:17,072
+Şimdi Ctrl ve E tuşlarına birlikte basın.
+
+18
+00:01:18,322 --> 00:01:21,685
+Arka yüz, Block Diagram. Asıl iş burada
+döner.
+
+19
+00:01:21,935 --> 00:01:27,168
+Öne koyduğunuz her nesnenin, arkada bir ucu
+vardır. Buna terminal denir.
+
+20
+00:01:27,318 --> 00:01:29,106
+Kontrol, veriyi içeri verir.
+
+21
+00:01:29,206 --> 00:01:31,421
+Gösterge, sonucu dışarı çıkarır.
+
+22
+00:01:36,171 --> 00:01:39,615
+İlk işimiz küçük. Motorun itkisini
+ölçeceğiz.
+
+23
+00:01:39,715 --> 00:01:43,454
+Yük hücresinden bize volt geliyor. Biz
+newton istiyoruz.
+
+24
+00:01:43,704 --> 00:01:46,840
+Önce yarım voltluk sıfır kaymasını
+çıkarıyoruz.
+
+25
+00:01:46,990 --> 00:01:49,000
+Sonra dört yüzle çarpıyoruz.
+
+26
+00:01:49,250 --> 00:01:52,343
+Üç buçuk volt girdi. Bin iki yüz newton
+çıktı.
+
+27
+00:01:52,793 --> 00:01:57,310
+Dikkat edin, kabloların rengi var. Renk,
+verinin türünü söyler.
+
+28
+00:01:57,460 --> 00:01:59,143
+Turuncu, ondalıklı sayı.
+
+29
+00:01:59,143 --> 00:02:00,454
+Mavi, tam sayı.
+
+30
+00:02:00,454 --> 00:02:02,260
+Yeşil, doğru ya da yanlış.
+
+31
+00:02:02,260 --> 00:02:03,448
+Pembe, metin.
+
+32
+00:02:03,598 --> 00:02:07,811
+Kablo kalınlaşırsa, içinde tek bir değer
+değil, bir dizi vardır.
+
+33
+00:02:08,161 --> 00:02:13,195
+Uyuşmayan iki ucu bağlarsanız, kablo
+kırılır. Çalıştır oku da kırılır.
+
+34
+00:02:13,345 --> 00:02:18,352
+Bu bir ceza değil. LabVIEW hatayı, program
+daha çalışmadan gösteriyor.
+
+35
+00:02:18,502 --> 00:02:20,846
+Ctrl B, kırık kabloları siler.
+
+36
+00:02:25,596 --> 00:02:27,846
+Şimdi, bu filmin en önemli cümlesi.
+
+37
+00:02:28,296 --> 00:02:33,234
+Bir düğüm, bütün girişlerine veri
+ulaştığında çalışır. Daha önce değil.
+
+38
+00:02:33,884 --> 00:02:39,639
+Metinle yazılan dillerde sırayı satırlar
+belirler. Burada sırayı, veri belirler.
+
+39
+00:02:39,889 --> 00:02:44,247
+Bakın, toplama bekliyor. Bir girişi hazır,
+öbürü hâlâ yolda.
+
+40
+00:02:44,797 --> 00:02:47,559
+İkinci değer geldi. Ve düğüm çalıştı.
+
+41
+00:02:48,009 --> 00:02:53,865
+Bunun güzel bir sonucu var. Birbirine bağlı
+olmayan iki iş, aynı anda yürüyebilir.
+
+42
+00:02:54,115 --> 00:02:59,288
+Sıra önemliyse, araya bir kablo çekersiniz.
+Çoğu zaman bu, hata kablosudur.
+
+43
+00:02:59,638 --> 00:03:03,589
+Akışı gözünüzle görmek için, araç
+çubuğundaki ampulü yakın.
+
+44
+00:03:03,839 --> 00:03:09,032
+Merak ettiğiniz kabloya da bir prob takın.
+İçinden geçen değeri okursunuz.
+
+45
+00:03:13,882 --> 00:03:19,074
+Tek ölçüm yetmez. Motor saniyelerce yanar,
+ölçümün de tekrarlanması gerekir.
+
+46
+00:03:19,224 --> 00:03:23,378
+While döngüsü, içindeki işi siz dur diyene
+kadar tekrarlar.
+
+47
+00:03:23,528 --> 00:03:28,449
+Soldaki i, kaçıncı turda olduğunuzu söyler.
+Saymaya sıfırdan başlar.
+
+48
+00:03:28,549 --> 00:03:32,661
+Sağ alttaki durdurma ucuna doğru değeri
+gelince, döngü biter.
+
+49
+00:03:32,811 --> 00:03:37,856
+İçine mutlaka bir bekleme koyun. Yoksa boşa
+dönen döngü, işlemciyi yorar.
+
+50
+00:03:38,306 --> 00:03:43,363
+For döngüsü ise kaç tur döneceğini baştan
+bilir. N kez çalışır ve biter.
+
+51
+00:03:43,513 --> 00:03:47,793
+Her turun sonucu, kenardaki tünelde birikip
+bir diziye dönüşür.
+
+52
+00:03:48,143 --> 00:03:50,701
+Peki döngü, bir önceki turu nasıl hatırlar?
+
+53
+00:03:51,051 --> 00:03:55,756
+Shift register ile. Sağdan giren değer, bir
+sonraki turda soldan çıkar.
+
+54
+00:03:56,006 --> 00:04:01,571
+En yüksek basıncı böyle buluruz. Eskisiyle
+yenisini karşılaştır, büyüğünü sakla.
+
+55
+00:04:01,921 --> 00:04:07,414
+Başlangıç değerini dışarıdan bağlamayı
+unutmayın. Yoksa önceki çalıştırmadan kalan
+
+56
+00:04:07,414 --> 00:04:08,669
+değerle başlar.
+
+57
+00:04:13,419 --> 00:04:17,424
+Artık ölçüyoruz ve hatırlıyoruz. Sıra karar
+vermekte.
+
+58
+00:04:17,574 --> 00:04:21,953
+Sınırımız elli beş bar. Basınç bunu aşarsa,
+vana kapanacak.
+
+59
+00:04:22,103 --> 00:04:27,451
+Case yapısı, üst üste duran sayfalar
+gibidir. Soru işaretine gelen değer, hangi
+
+60
+00:04:27,451 --> 00:04:29,596
+sayfanın çalışacağını seçer.
+
+61
+00:04:29,746 --> 00:04:31,504
+Yanlışsa, vana açık kalır.
+
+62
+00:04:31,854 --> 00:04:33,198
+Doğruysa, kapanır.
+
+63
+00:04:33,748 --> 00:04:38,667
+Ama gerçek bir test iki durumdan ibaret
+değil. Bekle, ateşle, ölç, kapat.
+
+64
+00:04:38,917 --> 00:04:43,718
+Bir while döngüsü. İçinde bir case. Durumu
+taşıyan bir shift register.
+
+65
+00:04:43,868 --> 00:04:48,938
+Buna durum makinesi denir. LabVIEW'da
+öğreneceğiniz en değerli kalıplardan
+
+66
+00:04:48,938 --> 00:04:49,736
+biridir.
+
+67
+00:04:49,886 --> 00:04:54,458
+Her durum kendi işini yapar, sonra sıradaki
+durumun adını bırakır.
+
+68
+00:05:00,208 --> 00:05:03,943
+Diyagram büyüdükçe kablolar çoğalır. Çözüm,
+toplamak.
+
+69
+00:05:04,093 --> 00:05:09,793
+Aynı türden değerler bir dizi olur. Farklı
+türden ama birbirine ait değerler, bir
+
+70
+00:05:09,793 --> 00:05:10,606
+cluster.
+
+71
+00:05:10,756 --> 00:05:14,724
+Zaman, basınç, itki, durum. Dört kablo, tek
+kablo olur.
+
+72
+00:05:15,274 --> 00:05:21,069
+Tekrar eden parçayı da SubVI yapın. Seçin,
+Edit menüsünden Create SubVI deyin.
+
+73
+00:05:21,219 --> 00:05:26,183
+Koca bir parça, tek bir simgeye dönüşür.
+Artık kendi fonksiyonunuz var.
+
+74
+00:05:26,533 --> 00:05:31,706
+İyi bir diyagram tek ekrana sığar.
+Sığmıyorsa, içinde saklanan bir SubVI
+
+75
+00:05:31,706 --> 00:05:32,459
+vardır.
+
+76
+00:05:37,209 --> 00:05:42,531
+Buraya kadar her şey bilgisayarın içindeydi.
+Şimdi kabloyu dışarı çıkarıyoruz.
+
+77
+00:05:42,681 --> 00:05:47,689
+Sensör, ölçüm kartı, LabVIEW. Fiziksel dünya
+bu yoldan içeri girer.
+
+78
+00:05:48,039 --> 00:05:51,627
+Kartla konuşmanın dili DAQmx. Sıra hep
+aynıdır.
+
+79
+00:05:51,727 --> 00:05:52,954
+Kanalı oluştur.
+
+80
+00:05:52,904 --> 00:05:54,237
+Saati ayarla.
+
+81
+00:05:54,187 --> 00:05:55,089
+Başlat.
+
+82
+00:05:55,039 --> 00:05:56,198
+Döngüde oku.
+
+83
+00:05:56,148 --> 00:05:57,250
+Ve temizle.
+
+84
+00:05:57,500 --> 00:06:03,107
+Alttan geçen hardal renkli kablo, hata
+kablosu. Bir yerde sorun çıkarsa, sonrakiler
+
+85
+00:06:03,107 --> 00:06:04,235
+bunu öğrenir.
+
+86
+00:06:04,585 --> 00:06:06,370
+Peki ne kadar hızlı okumalı?
+
+87
+00:06:06,520 --> 00:06:11,892
+Yavaş örneklerseniz sinyal size yalan
+söyler. Hızlı bir titreşimi, sakin bir dalga
+
+88
+00:06:11,892 --> 00:06:12,863
+sanırsınız.
+
+89
+00:06:13,213 --> 00:06:18,623
+Kural şu: en yüksek frekansın iki katından
+hızlı örnekleyin. Pratikte on katını
+
+90
+00:06:18,623 --> 00:06:19,626
+hedefleyin.
+
+91
+00:06:19,976 --> 00:06:23,818
+Biz saniyede bin örnek alıyoruz. Yüzer yüzer
+okuyoruz.
+
+92
+00:06:28,568 --> 00:06:32,377
+Son bir tehlike kaldı. Diske yazmak bazen
+uzun sürer.
+
+93
+00:06:32,527 --> 00:06:37,976
+Okuma ve kayıt aynı döngüdeyse, disk
+takıldığında ölçüm de bekler. Tampon taşar,
+
+94
+00:06:37,976 --> 00:06:39,180
+veri kaybolur.
+
+95
+00:06:39,630 --> 00:06:42,910
+Çözüm, işi ikiye bölmek. Üretici ve
+tüketici.
+
+96
+00:06:43,160 --> 00:06:48,539
+Üst döngü okur ve kuyruğa bırakır. Alt döngü
+kuyruktan alır, çizer ve kaydeder.
+
+97
+00:06:48,789 --> 00:06:53,322
+Disk yavaşlarsa kuyruk biraz uzar. Ama
+hiçbir ölçüm kaybolmaz.
+
+98
+00:06:53,672 --> 00:06:58,289
+Basınç sınırı da üst döngüde kalır. Çünkü o
+döngü, diski beklemez.
+
+99
+00:06:58,539 --> 00:07:03,494
+Kayıt için TDMS kullanın. Hızlıdır,
+eklentisiyle Excel'de de açılır.
+
+100
+00:07:06,344 --> 00:07:07,984
+Şimdi geri çekilip bakalım.
+
+101
+00:07:08,934 --> 00:07:10,124
+Okuyan döngü.
+
+102
+00:07:10,224 --> 00:07:11,706
+Karar veren case.
+
+103
+00:07:11,806 --> 00:07:13,211
+Hatırlayan register.
+
+104
+00:07:13,311 --> 00:07:14,545
+Taşıyan kuyruk.
+
+105
+00:07:14,645 --> 00:07:16,001
+Kaydeden döngü.
+
+106
+00:07:16,551 --> 00:07:18,368
+Artık hepsini tanıyorsunuz.
+
+107
+00:07:19,718 --> 00:07:23,917
+Aynı stant. Yeni bir motor. Ama bu sefer,
+biri bakıyor.
+
+108
+00:07:24,667 --> 00:07:25,396
+Üç.
+
+109
+00:07:25,596 --> 00:07:26,379
+İki.
+
+110
+00:07:26,579 --> 00:07:27,298
+Bir.
+
+111
+00:07:29,648 --> 00:07:31,037
+Basınç yükseliyor.
+
+112
+00:07:35,987 --> 00:07:38,595
+Vana kapandı. Motor yerinde duruyor.
+
+113
+00:07:39,145 --> 00:07:42,535
+Ve elimizde, her milisaniyesi kayıtlı bir
+test var.
+
+114
+00:07:43,885 --> 00:07:49,787
+Bir uyarı. Gerçek bir testte son güvenceyi
+yazılıma bırakmayın. Bağımsız, donanımsal
+
+115
+00:07:49,787 --> 00:07:51,653
+bir acil durdurma şart.
+
+116
+00:07:51,803 --> 00:07:56,983
+Kesin zamanlama gerekiyorsa, LabVIEW Real-
+Time ve FPGA bunun için var.
+
+117
+00:08:03,833 --> 00:08:07,293
+Şimdi sıra sizde. Bugün, yalnızca on beş
+dakika.
+
+118
+00:08:07,443 --> 00:08:13,637
+LabVIEW Community Edition'ı indirin. Kişisel
+ve ticari olmayan kullanım için ücretsiz.
+
+119
+00:08:13,887 --> 00:08:18,129
+Yeni bir VI açın. Bir kontrol, bir çarpma,
+bir gösterge.
+
+120
+00:08:18,279 --> 00:08:22,782
+Etrafına bir while döngüsü çizin. Ampulü
+yakın. Çalıştırın.
+
+121
+00:08:23,232 --> 00:08:25,002
+Ve verinin aktığını görün.
+

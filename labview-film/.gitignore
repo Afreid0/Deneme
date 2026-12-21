@@ -1,0 +1,8 @@
+node_modules/
+models/
+seg/
+vo/
+*.wav
+*.mp4
+*.jpg
+list.txt
