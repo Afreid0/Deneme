@@ -19,4 +19,6 @@
 
 Önizleme: `node snap.js 3 out.jpg 4 d3_05+2 d3_08+3` ya da `node snap.js 3 out.jpg 5 /40` (40 eşit aralıklı kare).
 
+Küçük resimler: `node thumb.js` (`out/kapak_N.png`, 1280x720).
+
 Ses modeli Supertonic 3, OpenRAIL-M lisanslıdır.
