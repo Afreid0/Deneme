@@ -1,0 +1,11 @@
+node_modules/
+models/
+seg/
+vo/
+out/
+d[1-6].json
+say.json
+l[1-6].txt
+*.wav
+*.jpg
+*.mp4
