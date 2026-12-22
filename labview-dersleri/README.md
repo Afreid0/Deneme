@@ -21,4 +21,6 @@
 
 Küçük resimler: `node thumb.js` (`out/kapak_N.png`, 1280x720).
 
+Video açıklamaları: `node desc.js` (`out/aciklama_N.txt`).
+
 Ses modeli Supertonic 3, OpenRAIL-M lisanslıdır.
