@@ -1,0 +1,18 @@
+@font-face{font-family:'Sofia Sans Extra Condensed';font-weight:600;src:url(node_modules/@fontsource/sofia-sans-extra-condensed/files/sofia-sans-extra-condensed-latin-600-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:'Sofia Sans Extra Condensed';font-weight:600;src:url(node_modules/@fontsource/sofia-sans-extra-condensed/files/sofia-sans-extra-condensed-latin-ext-600-normal.woff2);unicode-range:U+0100-02FF,U+1E00-1EFF}
+@font-face{font-family:'Sofia Sans Extra Condensed';font-weight:800;src:url(node_modules/@fontsource/sofia-sans-extra-condensed/files/sofia-sans-extra-condensed-latin-800-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:'Sofia Sans Extra Condensed';font-weight:800;src:url(node_modules/@fontsource/sofia-sans-extra-condensed/files/sofia-sans-extra-condensed-latin-ext-800-normal.woff2);unicode-range:U+0100-02FF,U+1E00-1EFF}
+@font-face{font-family:'Sofia Sans Extra Condensed';font-weight:900;src:url(node_modules/@fontsource/sofia-sans-extra-condensed/files/sofia-sans-extra-condensed-latin-900-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:'Sofia Sans Extra Condensed';font-weight:900;src:url(node_modules/@fontsource/sofia-sans-extra-condensed/files/sofia-sans-extra-condensed-latin-ext-900-normal.woff2);unicode-range:U+0100-02FF,U+1E00-1EFF}
+@font-face{font-family:'Sofia Sans';font-weight:500;src:url(node_modules/@fontsource/sofia-sans/files/sofia-sans-latin-500-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:'Sofia Sans';font-weight:500;src:url(node_modules/@fontsource/sofia-sans/files/sofia-sans-latin-ext-500-normal.woff2);unicode-range:U+0100-02FF,U+1E00-1EFF}
+@font-face{font-family:'Sofia Sans';font-weight:600;src:url(node_modules/@fontsource/sofia-sans/files/sofia-sans-latin-600-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:'Sofia Sans';font-weight:600;src:url(node_modules/@fontsource/sofia-sans/files/sofia-sans-latin-ext-600-normal.woff2);unicode-range:U+0100-02FF,U+1E00-1EFF}
+@font-face{font-family:'Sofia Sans';font-weight:700;src:url(node_modules/@fontsource/sofia-sans/files/sofia-sans-latin-700-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:'Sofia Sans';font-weight:700;src:url(node_modules/@fontsource/sofia-sans/files/sofia-sans-latin-ext-700-normal.woff2);unicode-range:U+0100-02FF,U+1E00-1EFF}
+@font-face{font-family:'Sofia Sans';font-weight:800;src:url(node_modules/@fontsource/sofia-sans/files/sofia-sans-latin-800-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:'Sofia Sans';font-weight:800;src:url(node_modules/@fontsource/sofia-sans/files/sofia-sans-latin-ext-800-normal.woff2);unicode-range:U+0100-02FF,U+1E00-1EFF}
+@font-face{font-family:'JetBrains Mono';font-weight:500;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:'JetBrains Mono';font-weight:500;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-ext-500-normal.woff2);unicode-range:U+0100-02FF,U+1E00-1EFF}
+@font-face{font-family:'JetBrains Mono';font-weight:700;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:'JetBrains Mono';font-weight:700;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-ext-700-normal.woff2);unicode-range:U+0100-02FF,U+1E00-1EFF}

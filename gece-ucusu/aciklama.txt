@@ -1,0 +1,31 @@
+BAŞLIK
+Hangi mühendis hangi yazılımı bilmeli? | GECE UÇUŞU
+
+Fırtınalı bir gecede dağ köyüne kan taşıyan bir drone. Onu tek bir mühendis yapmadı: dokuz masa, dokuz ekran. Bu film her masada hangi yazılımın açık olduğunu ve ne işe yaradığını anlatıyor.
+
+BÖLÜMLER
+0:00 Gece uçuşu
+0:37 Makine: SolidWorks, Ansys, AutoCAD
+1:03 Havacılık ve uzay: Ansys Fluent, XFLR5, MATLAB, CATIA
+1:21 Elektrik ve elektronik: LTspice, Altium, KiCad, ETAP, AutoCAD Electrical
+1:43 Bilgisayar ve yazılım: C++, Python, Git, Linux, SQL
+2:07 Mekatronik ve kontrol: Simulink, ROS 2, TIA Portal
+2:30 İnşaat ve harita: AutoCAD, Revit, SAP2000, ETABS, QGIS, ArcGIS
+2:50 Kimya ve malzeme: Aspen Plus, Thermo-Calc, Python
+3:09 Biyomedikal: LabVIEW, 3D Slicer, MATLAB
+3:27 Endüstri: Arena, SQL, Power BI, Excel
+3:45 Uçuş
+4:08 Nereden başlamalı?
+4:26 Tam liste (ekran görüntüsü al)
+
+NEREDEN BAŞLA
+1. Ortak zemin: Excel ve biraz Python
+2. Bölümünün ana programı: bir tane, ama iyi
+3. Projenin istediği: ihtiyaç duyduğun gün
+
+Sen hangi bölümdesin, ilk hangi programı öğrendin? Yoruma yaz.
+
+Liste başlangıç önerisidir, zorunluluk değildir; okula ve sektöre göre değişir. Lisans koşullarını indirmeden önce üreticinin sitesinden kontrol et. Hikâye ve ekrandaki değerler kurgudur, arayüzler temsili çizimdir. Seslendirme yapay zekâ ile üretilmiştir.
+Adı geçen ürünler sahiplerinin ticari markasıdır. Bu video bağımsızdır; hiçbir firmayla bağlantılı değildir.
+
+#mühendislik #yazılım #drone

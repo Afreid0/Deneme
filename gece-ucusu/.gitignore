@@ -1,0 +1,11 @@
+node_modules/
+models/
+seg/
+vo/
+out/
+__pycache__/
+sn*/
+*.wav
+*.jpg
+*.mp4
+l.txt
